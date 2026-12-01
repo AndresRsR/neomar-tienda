@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-01T16:01:23.826Z",
-  "totalVariantes": 499,
-  "totalStock": 688,
+  "updatedAt": "2026-12-01T20:21:59.290Z",
+  "totalVariantes": 497,
+  "totalStock": 684,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -2071,26 +2071,6 @@
       "pvp": 38,
       "imagen": "fotos_catalogo/c0012-cafe.webp",
       "updatedAt": "2026-10-06T08:37"
-    },
-    {
-      "id": "mtdbrflov114d355skc",
-      "inventarioId": "mtdbrflov114d355skc",
-      "variantKey": "c0004|chaqueta jean|chaqueta jean.|m|azul",
-      "codigo": "c0004",
-      "nombre": "Chaqueta Jean",
-      "categoria": "Chaquetas",
-      "detalle": "Chaqueta Jean.",
-      "talla": "M",
-      "color": "Azul",
-      "stock": 1,
-      "pvp": 28,
-      "imagen": "fotos_catalogo/c0004-azul.webp",
-      "updatedAt": "2026-11-07T07:22",
-      "fechaAdquisicion": "2026-08-28T14:08",
-      "fechaCompra": "2026-08-28T14:06",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mtdbrflbaa5w60gc49h",
-      "cantidadAdquirida": 2
     },
     {
       "id": "mtdbrflit3rn7799qw",
@@ -5567,10 +5547,10 @@
       "detalle": "DIFERENTES PRENDAS",
       "talla": "",
       "color": "VARIADO",
-      "stock": 63,
+      "stock": 62,
       "pvp": 2,
       "imagen": "fotos_catalogo/vario-variado.webp",
-      "updatedAt": "2026-11-27T14:32"
+      "updatedAt": "2026-12-01T13:32"
     },
     {
       "id": "mpsjmpvzn7fm3ts1f9b",
@@ -6615,21 +6595,6 @@
       "stock": 1,
       "pvp": 32,
       "imagen": "fotos_catalogo/v0002-jade.webp",
-      "updatedAt": "2026-09-08T17:19"
-    },
-    {
-      "id": "mo90fo3iut2f4aug43",
-      "inventarioId": "mo90fo3iut2f4aug43",
-      "variantKey": "v0002|vestido kendall faja|vestido llano tirantes|est (s/m)|negro",
-      "codigo": "V0002",
-      "nombre": "VESTIDO KENDALL FAJA",
-      "categoria": "Vestidos",
-      "detalle": "Vestido llano tirantes",
-      "talla": "EST (S/M)",
-      "color": "NEGRO",
-      "stock": 1,
-      "pvp": 32,
-      "imagen": "fotos_catalogo/v0002-negro.webp",
       "updatedAt": "2026-09-08T17:19"
     },
     {
@@ -8357,10 +8322,10 @@
       "detalle": "Vestido cuello bandeja, con amarre en un brazo y nudo en abdomen.",
       "talla": "EST (S/M)",
       "color": "CAFE CLARO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0091-cafe-claro.webp",
-      "updatedAt": "2026-11-06T13:39",
+      "updatedAt": "2026-12-01T11:39",
       "fechaAdquisicion": "2026-11-03T11:27",
       "fechaCompra": "2026-11-03T11:19",
       "tipoAdquisicion": "nuevo",
