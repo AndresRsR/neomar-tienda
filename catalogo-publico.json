@@ -1,7 +1,7 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-01T15:18:31.053Z",
+  "updatedAt": "2026-12-01T16:01:23.826Z",
   "totalVariantes": 499,
   "totalStock": 688,
   "items": [
@@ -1198,7 +1198,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0023-gris.webp",
-      "updatedAt": "2026-08-29T06:15",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-07-31T16:45",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -1215,10 +1215,10 @@
       "detalle": "Blusa en V con broches plateados",
       "talla": "S",
       "color": "negro",
-      "stock": 1,
+      "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0023-negro.webp",
-      "updatedAt": "2026-12-01T10:14",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-07-31T16:45",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -1238,24 +1238,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b026-rojo.webp",
-      "updatedAt": "2026-08-29T06:15",
-      "fechaAdquisicion": "2026-08-11T09:54",
-      "tipoAdquisicion": "nuevo"
-    },
-    {
-      "id": "msos6vzeo8nsp1u04jd",
-      "inventarioId": "msos6vzeo8nsp1u04jd",
-      "variantKey": "b0023|blusa suiza|blusa en v con broches plateados|l|rosado",
-      "codigo": "B0023",
-      "nombre": "Blusa Suiza",
-      "categoria": "Blusas",
-      "detalle": "Blusa en V con broches plateados",
-      "talla": "L",
-      "color": "rosado",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/b026-rosado.webp",
-      "updatedAt": "2026-11-10T13:56",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-08-11T09:54",
       "tipoAdquisicion": "nuevo"
     },
@@ -1272,7 +1255,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0023-verde.webp",
-      "updatedAt": "2026-08-29T06:15",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-07-31T16:45",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -1292,7 +1275,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0023-vino.webp",
-      "updatedAt": "2026-08-29T06:15",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-07-31T16:45",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -1312,7 +1295,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0023-vino.webp",
-      "updatedAt": "2026-08-29T06:15",
+      "updatedAt": "2026-12-01T10:38",
       "fechaAdquisicion": "2026-07-31T16:45",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -4007,7 +3990,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-azul-electrico.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtg75i9b8rh8rv",
@@ -4022,7 +4005,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-azul-electrico.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgk5ije2evr2n",
@@ -4037,7 +4020,7 @@
       "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-beige.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgrn5g7yz15ds",
@@ -4052,7 +4035,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-blanco.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "mv2u2xaxlelspd5fhxj",
@@ -4067,7 +4050,22 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-camel.webp",
-      "updatedAt": "2026-10-10T15:15"
+      "updatedAt": "2026-12-01T11:01"
+    },
+    {
+      "id": "mv2u2xaqatdyx21f8nh",
+      "inventarioId": "mv2u2xaqatdyx21f8nh",
+      "variantKey": "f0004|falda karol|falda short recta en tela loma, con abertura.|m|camel",
+      "codigo": "F0004",
+      "nombre": "FALDA KAROL",
+      "categoria": "Faldas",
+      "detalle": "Falda short recta en tela loma, con abertura.",
+      "talla": "M",
+      "color": "CAMEL",
+      "stock": 1,
+      "pvp": 22,
+      "imagen": "fotos_catalogo/f0004-camel.webp",
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "mv2u2xalu27exoehkar",
@@ -4082,7 +4080,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-camel.webp",
-      "updatedAt": "2026-10-10T15:15"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtg9vywdv98wuq",
@@ -4097,7 +4095,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-celeste.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgs5fx66i0pz8",
@@ -4112,7 +4110,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-ladrillo.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtg88ibdd43gyd",
@@ -4127,7 +4125,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-ladrillo.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgqu7rjanp039",
@@ -4142,7 +4140,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-ladrillo.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgmqx34ic3jw",
@@ -4157,7 +4155,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-mostaza.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgmxp4wwu2a7",
@@ -4172,7 +4170,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-mostaza.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgr394qw91kbg",
@@ -4187,22 +4185,22 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-mostaza.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
-      "id": "modprjtf30lih1q678v",
-      "inventarioId": "modprjtf30lih1q678v",
-      "variantKey": "f0004|falda karol|falda short recta en tela loma, con abertura.|s|negro",
+      "id": "mv2u2xajxggebs8vxea",
+      "inventarioId": "mv2u2xajxggebs8vxea",
+      "variantKey": "f0004|falda karol|falda short recta en tela loma, con abertura.|s|rojo",
       "codigo": "F0004",
       "nombre": "FALDA KAROL",
       "categoria": "Faldas",
       "detalle": "Falda short recta en tela loma, con abertura.",
       "talla": "S",
-      "color": "NEGRO",
-      "stock": 2,
+      "color": "ROJO",
+      "stock": 1,
       "pvp": 22,
-      "imagen": "fotos_catalogo/f0004-negro.webp",
-      "updatedAt": "2026-11-24T16:24"
+      "imagen": "fotos_catalogo/f0004-rojo.webp",
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtgti43v7qvf3",
@@ -4217,7 +4215,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-rosado.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modprjtg24jilwe5d1v",
@@ -4232,7 +4230,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0004-rosado.webp",
-      "updatedAt": "2026-09-22T17:25"
+      "updatedAt": "2026-12-01T11:01"
     },
     {
       "id": "modqgc9eqqaozvlxorm",
