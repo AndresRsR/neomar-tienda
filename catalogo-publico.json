@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-11T17:56:18.972Z",
-  "totalVariantes": 480,
-  "totalStock": 699,
+  "updatedAt": "2026-12-11T20:02:13.844Z",
+  "totalVariantes": 479,
+  "totalStock": 697,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -1550,10 +1550,10 @@
       "detalle": "Blusa strapless con vuelo",
       "talla": "Única",
       "color": "rojo",
-      "stock": 3,
+      "stock": 2,
       "pvp": 20,
       "imagen": "fotos_catalogo/b0024-rojo.webp",
-      "updatedAt": "2026-12-08T07:24",
+      "updatedAt": "2026-12-11T14:31",
       "fechaAdquisicion": "2026-08-11T10:32",
       "fechaCompra": "2026-08-11T12:00",
       "tipoAdquisicion": "nuevo",
@@ -4873,21 +4873,6 @@
       "updatedAt": "2026-10-13T07:39"
     },
     {
-      "id": "modqgc9esol9w83ea4l",
-      "inventarioId": "modqgc9esol9w83ea4l",
-      "variantKey": "f0005|falda sammy|falda 3/4 en tela loma.|s|rojo",
-      "codigo": "F0005",
-      "nombre": "FALDA SAMMY",
-      "categoria": "Faldas",
-      "detalle": "Falda 3/4 en tela loma.",
-      "talla": "S",
-      "color": "ROJO",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/f0005-rojo.webp",
-      "updatedAt": "2026-10-13T07:39"
-    },
-    {
       "id": "modqgc9e0bz6v1qkrs1r",
       "inventarioId": "modqgc9e0bz6v1qkrs1r",
       "variantKey": "f0005|falda sammy|falda 3/4 en tela loma.|l|rosado",
@@ -6183,26 +6168,6 @@
       "cantidadAdquirida": 1
     },
     {
-      "id": "mpsphuae9w4nxf7aty8",
-      "inventarioId": "mpsphuae9w4nxf7aty8",
-      "variantKey": "v0024|vestido alejandra|vestido en tela lomas, con lazos en el pecho.|est (s/m)|beige",
-      "codigo": "v0024",
-      "nombre": "Vestido Alejandra",
-      "categoria": "Vestidos",
-      "detalle": "Vestido en tela lomas, con lazos en el pecho.",
-      "talla": "EST (S/M)",
-      "color": "Beige",
-      "stock": 1,
-      "pvp": 30,
-      "imagen": "fotos_catalogo/v0024-beige.webp",
-      "updatedAt": "2026-06-17T20:26",
-      "fechaAdquisicion": "2026-05-30",
-      "fechaCompra": "2026-05-30",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mpsphuaj1sh6t9t0ari",
-      "cantidadAdquirida": 1
-    },
-    {
       "id": "mxeokt98tv4jc5usm6h",
       "inventarioId": "mxeokt98tv4jc5usm6h",
       "variantKey": "v0102|vestido alejandra|vestido en suplex con capa.|est (s/m)|blanco",
@@ -6241,6 +6206,26 @@
       "tipoAdquisicion": "nuevo",
       "compraId": "mxeofbhr6p90tjmsgvv",
       "cantidadAdquirida": 3
+    },
+    {
+      "id": "mpsphuae9w4nxf7aty8",
+      "inventarioId": "mpsphuae9w4nxf7aty8",
+      "variantKey": "v0024|vestido almendra|vestido en tela lomas, con lazos en el pecho.|est (s/m)|beige",
+      "codigo": "v0024",
+      "nombre": "Vestido Almendra",
+      "categoria": "Vestidos",
+      "detalle": "Vestido en tela lomas, con lazos en el pecho.",
+      "talla": "EST (S/M)",
+      "color": "Beige",
+      "stock": 1,
+      "pvp": 30,
+      "imagen": "fotos_catalogo/v0024-beige.webp",
+      "updatedAt": "2026-12-11T14:49",
+      "fechaAdquisicion": "2026-05-30",
+      "fechaCompra": "2026-05-30",
+      "tipoAdquisicion": "nuevo",
+      "compraId": "mpsphuaj1sh6t9t0ari",
+      "cantidadAdquirida": 1
     },
     {
       "id": "mw5h26gj0uo28ygqliu",
