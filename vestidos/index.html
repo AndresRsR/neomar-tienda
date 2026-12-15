@@ -849,6 +849,16 @@ section { padding: clamp(60px,10vw,120px) 5%; }
   padding: 0;
 }
 .category-accordion.show { display: flex; }
+.dress-filters { min-width: 0; margin: 24px 0 0; padding: 0; border: 0; }
+.dress-filters[hidden] { display: none; }
+.dress-filters legend { padding: 0; margin-bottom: 8px; font-family: 'Cormorant Garamond', serif; font-size: 24px; color: var(--text); letter-spacing: 0; }
+.dress-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: min(100%, 420px); border-bottom: 1px solid var(--border); }
+.dress-option { position: relative; cursor: pointer; min-width: 0; }
+.dress-option input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.dress-option > span { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 10px; border-bottom: 2px solid transparent; font-size: 14px; letter-spacing: 0; color: var(--text-muted); transition: color .2s, border-color .2s; }
+.dress-option small { min-width: 2ch; font-size: 11px; font-variant-numeric: tabular-nums; }
+.dress-option input:checked + span { border-bottom-color: var(--rose); color: var(--text); font-weight: 600; }
+.dress-option input:focus-visible + span { outline: 2px solid var(--rose); outline-offset: -2px; }
 .category-panel {
   position: relative;
   flex: 1 1 0;
@@ -4377,6 +4387,14 @@ footer {
     <div class="section-title">Encuentra tu <em>estilo</em></div>
   </div>
   <div class="category-accordion reveal" id="categoryAccordion" aria-label="Explorar categorías destacadas"></div>
+  <fieldset class="dress-filters" id="dressFilters" hidden>
+    <legend>Vestidos</legend>
+    <div class="dress-options">
+      <label class="dress-option"><input type="radio" name="dressLength" value="Vestidos" onchange="setCatByName(this.value,{scroll:false})"><span>Todos <small id="dressCountAll">0</small></span></label>
+      <label class="dress-option"><input type="radio" name="dressLength" value="Vestidos largos" onchange="setCatByName(this.value,{scroll:false})"><span>Largos <small id="dressCountLong">0</small></span></label>
+      <label class="dress-option"><input type="radio" name="dressLength" value="Vestidos cortos" onchange="setCatByName(this.value,{scroll:false})"><span>Cortos <small id="dressCountShort">0</small></span></label>
+    </div>
+  </fieldset>
 
   <!-- FILTROS -->
   <div class="filters-bar reveal">
@@ -4731,6 +4749,7 @@ function normalizarProductoPublico(p) {
     variantKey: textValue(p.variantKey || p.clave),
     codigo: codigo,
     nombre: nombre,
+    categoria: textValue(p.categoria || p.category),
     detalle: detalle,
     talla: talla,
     color: color,
@@ -4947,7 +4966,7 @@ function renderNavState() {
   var section = document.getElementById('coleccion');
   if (section) {
     section.classList.toggle('is-black-friday', saleActive);
-    section.querySelector('.section-title').innerHTML = saleActive ? 'NEO BLACK' : 'Encuentra tu <em>estilo</em>';
+    section.querySelector('.section-title').innerHTML = saleActive ? 'NEO BLACK' : (categoriaPrincipal(catActive) === 'Vestidos' ? 'Vestidos' : 'Encuentra tu <em>estilo</em>');
     section.querySelector('.section-tag').textContent = saleActive ? 'Ofertas -15%' : 'Colección Disponible';
   }
   document.querySelectorAll('[data-nav="liquidaciones"]').forEach(function(el) {
@@ -5023,7 +5042,10 @@ function categoriaPorPalabra(p) {
   if (p === 'CARTERA' || p === 'CARTERAS' || p === 'MOCHILA') return 'Carteras';
   return '';
 }
-function categoriaDe(nombre, detalle) {
+function categoriaDe(nombre, detalle, guardada) {
+  var categoria = textoCategoria(guardada).trim();
+  if (/^VESTIDOS? CORTOS?$/.test(categoria)) return 'Vestidos cortos';
+  if (/^VESTIDOS?(?: LARGOS?)?$/.test(categoria)) return 'Vestidos';
   var principal = categoriaPorPalabra(primeraPalabraCategoria(detalle)) || categoriaPorPalabra(primeraPalabraCategoria(nombre));
   if (principal) return principal;
   var n = (textoCategoria(nombre) + ' ' + textoCategoria(detalle));
@@ -5041,6 +5063,32 @@ function categoriaDe(nombre, detalle) {
   if (n.indexOf('CORSET') >= 0) return 'Corsets';
   if (n.indexOf('CAMISETA') >= 0) return 'Tops';
   return 'Otros';
+}
+function categoriaPrincipal(cat) {
+  return cat === 'Vestidos cortos' || cat === 'Vestidos largos' ? 'Vestidos' : cat;
+}
+function categoriaGrupo(g) {
+  if ((g.variantes || []).some(function(v) { return /^VESTIDOS? CORTOS?$/.test(textoCategoria(v.categoria).trim()); })) return 'Vestidos cortos';
+  return categoriaDe(g.base.nombre, g.base.detalle, g.base.categoria);
+}
+function grupoCoincideCategoria(g) {
+  var cat = categoriaGrupo(g);
+  if (catActive === 'Todas') return true;
+  if (catActive === 'Vestidos') return categoriaPrincipal(cat) === 'Vestidos';
+  if (catActive === 'Vestidos largos') return cat === 'Vestidos';
+  return cat === catActive;
+}
+function renderDressFilters() {
+  var el = document.getElementById('dressFilters');
+  if (!el) return;
+  el.hidden = saleActive || categoriaPrincipal(catActive) !== 'Vestidos';
+  if (el.hidden) return;
+  var dresses = allGroups.filter(function(g) { return categoriaPrincipal(categoriaGrupo(g)) === 'Vestidos'; });
+  var shorts = dresses.filter(function(g) { return categoriaGrupo(g) === 'Vestidos cortos'; }).length;
+  document.getElementById('dressCountAll').textContent = dresses.length;
+  document.getElementById('dressCountLong').textContent = dresses.length - shorts;
+  document.getElementById('dressCountShort').textContent = shorts;
+  el.querySelectorAll('input').forEach(function(input) { input.checked = input.value === catActive; });
 }
 
 // ══ COLOR MAP ══
@@ -5492,6 +5540,7 @@ function currentProductParam() {
 function categoryUrlForName(cat) {
   cat = textValue(cat || 'Todas');
   if (!cat || cat === 'Todas') return productBaseUrl();
+  if (cat === 'Vestidos largos' || cat === 'Vestidos cortos') return siteRootUrl() + 'vestidos/?largo=' + (cat === 'Vestidos cortos' ? 'cortos' : 'largos');
   var seoSlug = Object.keys(SEO_CATEGORY_PAGES).find(function(slug) { return SEO_CATEGORY_PAGES[slug].cat === cat; });
   if (seoSlug) return siteRootUrl() + seoSlug + '/';
   return productBaseUrl() + '?categoria=' + encodeURIComponent(slugValue(cat));
@@ -5509,7 +5558,11 @@ function currentLiquidationParam() {
 }
 function currentCategoryParam() {
   try {
-    var queryCat = textValue(new URLSearchParams(window.location.search).get('categoria')).toLowerCase();
+    var params = new URLSearchParams(window.location.search);
+    var queryCat = textValue(params.get('categoria')).toLowerCase();
+    var cat = queryCat || categoryPathSlugFromLocation();
+    var largo = params.get('largo');
+    if (cat === 'vestidos' && (largo === 'cortos' || largo === 'largos')) return 'vestidos-' + largo;
     if (queryCat) return queryCat;
     return categoryPathSlugFromLocation();
   } catch(e) {
@@ -5526,6 +5579,7 @@ function currentQueryCategoryParam() {
 function findCategoryByParam(value) {
   var key = slugValue(value);
   if (!key) return 'Todas';
+  if ((key === 'vestidos-cortos' || key === 'vestidos-largos') && categories.indexOf('Vestidos') >= 0) return key === 'vestidos-cortos' ? 'Vestidos cortos' : 'Vestidos largos';
   return (categories || []).find(function(cat) { return slugValue(cat) === key; }) || '';
 }
 function seoUrlForCategory(cat) {
@@ -5540,6 +5594,11 @@ function updateSeoForRoute(productGroup) {
   }
   var pathSlug = categoryPathSlugFromLocation();
   var pathSeo = pathSlug ? seoCategoryBySlug(pathSlug) : null;
+  var dressCat = findCategoryByParam(currentCategoryParam());
+  if (dressCat === 'Vestidos cortos' || dressCat === 'Vestidos largos') {
+    setDocumentSeo(dressCat + ' en Ecuador | NEOMAR', dressCat + ' de NEOMAR. Encuentra tu modelo y compra por WhatsApp.', siteRootUrl() + 'vestidos/', 'noindex,follow');
+    return;
+  }
   if (pathSeo) {
     setDocumentSeo(pathSeo.title, pathSeo.description, seoUrlForCategory(pathSeo.cat), 'index,follow');
     return;
@@ -5604,7 +5663,7 @@ function setProductUrl(g, replace) {
 }
 function clearProductUrl(replace) {
   if (!history || !history.pushState) return;
-  var url = siteRootUrl();
+  var url = saleActive ? liquidationUrl() : categoryUrlForName(catActive);
   if (window.location.href === url) return;
   if (replace) history.replaceState({}, '', url);
   else history.pushState({}, '', url);
@@ -5698,7 +5757,7 @@ window.addEventListener('DOMContentLoaded', function() {
     else {
       closeModal(false);
       if (currentLiquidationParam()) applyLiquidationFromUrl();
-      else if (currentCategoryParam()) applyCategoryFromUrl();
+      else if (currentCategoryParam()) { applyCategoryFromUrl(); renderProducts(); }
       else setCatByName('Todas', { updateUrl: false, scroll: false });
     }
   });
@@ -5781,7 +5840,7 @@ function heroCarouselItems() {
         src: src,
         auto: generatedImgSrc(v),
         nombre: nombre,
-        meta: [categoriaDe(nombre, detalle), textValue(v.color)].filter(Boolean).join(' - ')
+        meta: [categoriaDe(nombre, detalle, v.categoria || g.base.categoria), textValue(v.color)].filter(Boolean).join(' - ')
       });
     });
   });
@@ -6297,8 +6356,7 @@ function neutralFilterByActive() {
 }
 function colorFilterCount() {
   return allGroups.filter(function(g) {
-    var cat = categoriaDe(g.base.nombre, g.base.detalle);
-    if (catActive !== 'Todas' && cat !== catActive) return false;
+    if (!grupoCoincideCategoria(g)) return false;
     if (!grupoCoincideTallaColor(g)) return false;
     if (searchQ) {
       var hay = g.base.nombre.toLowerCase().indexOf(searchQ) >= 0 ||
@@ -6507,7 +6565,7 @@ function categoriaPanelPreferred(cat, candidates) {
 function categoriaPanelCandidates(cat) {
   var out = [];
   allGroups.forEach(function(g) {
-    if (categoriaDe(g.base.nombre, g.base.detalle) !== cat) return;
+    if (categoriaPrincipal(categoriaGrupo(g)) !== cat) return;
     var totalGrupo = grupoStockTotal(g);
     if (totalGrupo <= 0) return;
     (g.variantes || []).forEach(function(v) {
@@ -6537,7 +6595,7 @@ function categoriaPanelCandidates(cat) {
 function categoriaPanelItems() {
   var catSet = {};
   allGroups.forEach(function(g) {
-    var cat = categoriaDe(g.base.nombre, g.base.detalle);
+    var cat = categoriaPrincipal(categoriaGrupo(g));
     if (cat && cat !== 'Otros' && grupoStockTotal(g) > 0) catSet[cat] = true;
   });
   var cats = ordenarCategorias(Object.keys(catSet));
@@ -6559,7 +6617,7 @@ function categoriaPanelItems() {
     }
     var gruposCat = {};
     allGroups.forEach(function(g) {
-      if (categoriaDe(g.base.nombre, g.base.detalle) === cat && grupoStockTotal(g) > 0) gruposCat[g.key] = grupoStockTotal(g);
+      if (categoriaPrincipal(categoriaGrupo(g)) === cat && grupoStockTotal(g) > 0) gruposCat[g.key] = grupoStockTotal(g);
     });
     var totalCat = Object.keys(gruposCat).reduce(function(s, k) { return s + gruposCat[k]; }, 0);
     return {
@@ -6584,7 +6642,7 @@ function renderCategoryAccordion() {
     return;
   }
   el.innerHTML = items.map(function(item, idx) {
-    var active = catActive !== 'Todas' && catActive === item.cat;
+    var active = catActive !== 'Todas' && categoriaPrincipal(catActive) === item.cat;
     var src = item.src || '';
     var imgHtml = src
       ? '<img src="'+escapeAttr(src)+'" alt="'+escapeAttr(item.cat+' de moda femenina NEOMAR')+'" loading="lazy" data-auto-src="'+escapeAttr(item.auto || '')+'" data-fallback-root="'+escapeAttr(src)+'" data-fallback-step="0" data-last-good-src="" onload="this.style.display=\'block\';this.setAttribute(\'data-last-good-src\',this.getAttribute(\'src\')||\'\')" onerror="if(!fallbackImg(this))this.style.display=\'none\'">'
@@ -6607,7 +6665,7 @@ function buildFilters() {
   var catSet = { 'Todas': true };
   var sizeSet = { 'Todas': true };
   allGroups.forEach(function(g) {
-    catSet[categoriaDe(g.base.nombre, g.base.detalle)] = true;
+    catSet[categoriaPrincipal(categoriaGrupo(g))] = true;
     g.variantes.forEach(function(v) {
       if (v.talla && v.talla !== 'Única') sizeSet[v.talla] = true;
     });
@@ -6708,7 +6766,8 @@ function clearSearch() {
 }
 
 function scrollToCatalogProducts() {
-  var target = document.getElementById('productsGrid');
+  var dressFilters = document.getElementById('dressFilters');
+  var target = dressFilters && !dressFilters.hidden ? dressFilters : document.getElementById('productsGrid');
   if (!target) return;
   var header = document.getElementById('header');
   var offset = (header ? header.offsetHeight : 0) + 18;
@@ -6723,7 +6782,7 @@ function scrollToCatalogProducts() {
 // ══ BUILD FOOTER CATS ══
 function buildFooterCats() {
   var catSet = {};
-  allGroups.forEach(function(g) { catSet[categoriaDe(g.base.nombre, g.base.detalle)] = true; });
+  allGroups.forEach(function(g) { catSet[categoriaPrincipal(categoriaGrupo(g))] = true; });
   var cats = ordenarCategorias(Object.keys(catSet));
   document.getElementById('footerCatLinks').innerHTML = cats.slice(0,6).map(function(c) {
     return '<li><a href="'+escapeAttr(categoryUrlForName(c))+'" onclick="setCatByName('+jsArg(c)+');return false;">'+escapeHtml(c)+'</a></li>';
@@ -6734,7 +6793,7 @@ function setCatByName(cat, options) {
   saleActive = false;
   catActive = cat;
   document.querySelectorAll('#catFilters .filter-pill').forEach(function(b) {
-    b.classList.toggle('active', b.textContent === cat);
+    b.classList.toggle('active', b.textContent === categoriaPrincipal(cat));
   });
   actualizarColorFilterSummary();
   if (options.updateUrl !== false) setCategoryUrl(catActive, false);
@@ -6748,6 +6807,7 @@ function renderProducts() {
   var filtered = getFilteredGroups();
 
   var grid = document.getElementById('productsGrid');
+  renderDressFilters();
   renderNavState();
   renderCatalogShowcase(!saleActive && catActive === 'Todas' ? filtered : []);
   if (!filtered.length) {
@@ -7168,7 +7228,7 @@ function buildCatalogMiniCard(g, idx, kind) {
     : [fechaCortaCatalogo(grupoFechaAdquisicionValor(g) || grupoFechaValor(g)), color].filter(Boolean).join(' - ');
   return '<button type="button" class="catalog-mini-card" onclick="openModalByKey('+jsArg(key)+','+jsArg(color)+')">'+
     '<span class="catalog-mini-img">'+
-      '<span class="catalog-mini-fallback">'+catIcon(categoriaDe(p.nombre, p.detalle))+'</span>'+
+      '<span class="catalog-mini-fallback">'+catIcon(categoriaDe(p.nombre, p.detalle, p.categoria))+'</span>'+
       imgHtml+
     '</span>'+
     '<span class="catalog-mini-meta">'+
@@ -7222,7 +7282,7 @@ function renderCatalogShowcase(groups) {
 function buildCardData(g, idx, previousInitialColor) {
   var p = g.base;
   var safeIdx = idx;
-  var cat = categoriaDe(p.nombre, p.detalle);
+  var cat = categoriaGrupo(g);
   var cardId = 'card-img-'+safeIdx;
   var totalStock = g.variantes.reduce(function(s,v){ return s+(v.stock||0); }, 0);
   var colors = [];
@@ -7325,7 +7385,7 @@ function catIcon(cat) {
     'Vestidos':'👗','Enterizos':'👗','Faldas':'👗','Shorts':'👖',
     'Pantalones':'👖','Chalecos':'🥻','Corsets':'💃','Tops':'👕','Carteras':'👜','Otros':'✨'
   };
-  return map[cat] || '✨';
+  return map[categoriaPrincipal(cat)] || '✨';
 }
 
 function toggleWish(e, idx) {
@@ -7347,10 +7407,9 @@ function quickWha(e, idx) {
 
 function getFilteredGroups() {
   var filtered = allGroups.filter(function(g) {
-    var cat = categoriaDe(g.base.nombre, g.base.detalle);
     if (saleActive) {
       if (!grupoEnLiquidacion(g)) return false;
-    } else if (catActive !== 'Todas' && cat !== catActive) return false;
+    } else if (!grupoCoincideCategoria(g)) return false;
     if (!grupoCoincideTallaColor(g)) return false;
     if (searchQ) {
       var hay = g.base.nombre.toLowerCase().indexOf(searchQ) >= 0 ||
@@ -7402,7 +7461,7 @@ function openGroupModal(g, preferredColor, options) {
   mCartQty = 1;
 
   var p = g.base;
-  var cat = categoriaDe(p.nombre, p.detalle);
+  var cat = categoriaGrupo(g);
 
   document.getElementById('modalTag').textContent = cat;
   document.getElementById('modalTitle').textContent = p.nombre;
