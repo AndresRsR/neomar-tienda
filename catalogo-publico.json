@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-17T19:34:45.356Z",
-  "totalVariantes": 452,
-  "totalStock": 641,
+  "updatedAt": "2026-12-17T21:47:55.725Z",
+  "totalVariantes": 451,
+  "totalStock": 638,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -5712,10 +5712,10 @@
       "detalle": "DIFERENTES PRENDAS",
       "talla": "",
       "color": "VARIADO",
-      "stock": 49,
+      "stock": 48,
       "pvp": 2,
       "imagen": "fotos_catalogo/vario-variado.webp",
-      "updatedAt": "2026-12-17T13:23"
+      "updatedAt": "2026-12-17T16:32"
     },
     {
       "id": "mpsjmpvzn7fm3ts1f9b",
@@ -6221,26 +6221,6 @@
       "tipoAdquisicion": "nuevo",
       "compraId": "mw0tymiv04m1sedc2qgj",
       "cantidadAdquirida": 3
-    },
-    {
-      "id": "mwglwgn9751x60bam6t",
-      "inventarioId": "mwglwgn9751x60bam6t",
-      "variantKey": "v0095|vestido jazmin|vestido de randa, estilo coreano corto.|est (s/m)|amarillo",
-      "codigo": "V0095",
-      "nombre": "Vestido Jazmin",
-      "categoria": "Vestidos cortos",
-      "detalle": "Vestido de randa, estilo coreano corto.",
-      "talla": "EST (S/M)",
-      "color": "AMARILLO",
-      "stock": 1,
-      "pvp": 33,
-      "imagen": "fotos_catalogo/v0095-amarillo.webp",
-      "updatedAt": "2026-12-15T09:15",
-      "fechaAdquisicion": "2026-11-14T11:14",
-      "fechaCompra": "2026-11-14T11:10",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mwglrhxpy8ayu2ekgga",
-      "cantidadAdquirida": 2
     },
     {
       "id": "mwglwgmy2ibrm3pgrro",
@@ -7212,10 +7192,10 @@
       "detalle": "Vestido strapless, recto con vuelo en una pierna de tela brillosa",
       "talla": "EST (S/M)",
       "color": "PLATEADO BLANCO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 28,
       "imagen": "fotos_catalogo/v0100-plateado-blanco.webp",
-      "updatedAt": "2026-12-15T09:17",
+      "updatedAt": "2026-12-17T16:32",
       "fechaAdquisicion": "2026-12-04T15:05",
       "fechaCompra": "2026-12-04T14:58",
       "tipoAdquisicion": "nuevo",
