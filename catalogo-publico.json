@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-22T13:49:09.935Z",
+  "updatedAt": "2026-12-22T14:37:16.617Z",
   "totalVariantes": 477,
-  "totalStock": 895,
+  "totalStock": 894,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -1373,7 +1373,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0041-azul-noche.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-12-04T18:00",
       "fechaCompra": "2026-12-04T17:54",
       "tipoAdquisicion": "nuevo",
@@ -1393,7 +1393,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0041-beige.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-12-04T18:00",
       "fechaCompra": "2026-12-04T17:54",
       "tipoAdquisicion": "nuevo",
@@ -1433,7 +1433,7 @@
       "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0041-rosado.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-12-04T18:00",
       "fechaCompra": "2026-12-04T17:54",
       "tipoAdquisicion": "nuevo",
@@ -1678,7 +1678,7 @@
       "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0021-amarillo.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-07-31T16:38",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -1698,7 +1698,7 @@
       "stock": 3,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0021-azul-petroleo.webp",
-      "updatedAt": "2026-12-22T08:49"
+      "updatedAt": "2026-12-22T08:56"
     },
     {
       "id": "ms9grv8dtf1gfeychx",
@@ -1733,7 +1733,7 @@
       "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0021-blanco.webp",
-      "updatedAt": "2026-12-22T08:49"
+      "updatedAt": "2026-12-22T08:56"
     },
     {
       "id": "ms9grv8poegicizv5k",
@@ -1808,7 +1808,7 @@
       "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0021-rojo.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-07-31T16:38",
       "fechaCompra": "2026-07-31",
       "tipoAdquisicion": "nuevo",
@@ -4005,10 +4005,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "S",
       "color": "NEGRO",
-      "stock": 6,
+      "stock": 5,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-negro.webp",
-      "updatedAt": "2026-12-20T12:21"
+      "updatedAt": "2026-12-22T09:23"
     },
     {
       "id": "msp69ut69fw57mh0yzj",
@@ -7063,7 +7063,7 @@
       "stock": 1,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0108-rojo.webp",
-      "updatedAt": "2026-12-22T08:49",
+      "updatedAt": "2026-12-22T08:56",
       "fechaAdquisicion": "2026-12-21T18:06",
       "fechaCompra": "2026-12-21T15:15",
       "tipoAdquisicion": "nuevo",
