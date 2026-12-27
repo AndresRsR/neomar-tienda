@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-26T15:49:13.852Z",
-  "totalVariantes": 440,
-  "totalStock": 781,
+  "updatedAt": "2026-12-27T19:47:36.243Z",
+  "totalVariantes": 436,
+  "totalStock": 762,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -355,10 +355,10 @@
       "detalle": "Blusa estilo napoleon con cierre.",
       "talla": "EST (S/M)",
       "color": "CAFE",
-      "stock": 6,
+      "stock": 5,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0046-cafe.webp",
-      "updatedAt": "2026-12-24T13:29",
+      "updatedAt": "2026-12-26T17:26",
       "fechaAdquisicion": "2026-12-20T11:38",
       "fechaCompra": "2026-12-20T11:32",
       "tipoAdquisicion": "nuevo",
@@ -1035,10 +1035,10 @@
       "detalle": "Camiseta polka dot basica, tipo fajera.",
       "talla": "EST (S/M)",
       "color": "AMARILLO",
-      "stock": 3,
+      "stock": 2,
       "pvp": 15,
       "imagen": "fotos_catalogo/b0044-amarillo.webp",
-      "updatedAt": "2026-12-20T11:26",
+      "updatedAt": "2026-12-26T12:48",
       "fechaAdquisicion": "2026-12-20T11:26",
       "fechaCompra": "2026-12-20T11:22",
       "tipoAdquisicion": "nuevo",
@@ -2865,10 +2865,10 @@
       "detalle": "Corset Victoriano con manga de randa y lazo en pecho",
       "talla": "M",
       "color": "BLANCO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 26,
       "imagen": "fotos_catalogo/co0002-blanco.webp",
-      "updatedAt": "2026-12-19T11:16",
+      "updatedAt": "2026-12-26T13:36",
       "fechaAdquisicion": "2026-10-10T06:09",
       "fechaCompra": "2026-10-10T06:05",
       "tipoAdquisicion": "nuevo",
@@ -3148,26 +3148,6 @@
       "stock": 1,
       "pvp": 38,
       "imagen": "fotos_catalogo/e2069-rojo.webp",
-      "updatedAt": "2026-08-11T10:00",
-      "fechaAdquisicion": "2026-08-11T10:00",
-      "fechaCompra": "2026-08-11",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "msosejncu5g0cb9evx",
-      "cantidadAdquirida": 1
-    },
-    {
-      "id": "msosejn3p1f94pqc8o",
-      "inventarioId": "msosejn3p1f94pqc8o",
-      "variantKey": "e2069|enterizo infiniti|enterizo|única|verde manzana",
-      "codigo": "e2069",
-      "nombre": "Enterizo Infiniti",
-      "categoria": "Enterizos",
-      "detalle": "Enterizo",
-      "talla": "Única",
-      "color": "verde manzana",
-      "stock": 1,
-      "pvp": 38,
-      "imagen": "fotos_catalogo/e2069-verde-manzana.webp",
       "updatedAt": "2026-08-11T10:00",
       "fechaAdquisicion": "2026-08-11T10:00",
       "fechaCompra": "2026-08-11",
@@ -3515,10 +3495,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "L",
       "color": "BEIGE",
-      "stock": 5,
+      "stock": 4,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-beige.webp",
-      "updatedAt": "2026-12-26T10:14"
+      "updatedAt": "2026-12-26T17:11"
     },
     {
       "id": "modoksyz37rg3aznjes",
@@ -3725,10 +3705,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "XL",
       "color": "NEGRO",
-      "stock": 5,
+      "stock": 4,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-negro.webp",
-      "updatedAt": "2026-12-24T17:45"
+      "updatedAt": "2026-12-26T12:57"
     },
     {
       "id": "msp69ut4fsnsjqjr50s",
@@ -3804,26 +3784,6 @@
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-vino.webp",
       "updatedAt": "2026-12-18T19:10"
-    },
-    {
-      "id": "mw59xwnkizth4ppx6o",
-      "inventarioId": "mw59xwnkizth4ppx6o",
-      "variantKey": "f0010|falda divine|falda short recta en cuerina, con dije de cinturon|s|beige",
-      "codigo": "F0010",
-      "nombre": "Falda Divine",
-      "categoria": "Faldas",
-      "detalle": "Falda short recta en cuerina, con dije de cinturon",
-      "talla": "S",
-      "color": "BEIGE",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/f0010-beige.webp",
-      "updatedAt": "2026-11-07T05:31",
-      "fechaAdquisicion": "2026-11-06T15:53",
-      "fechaCompra": "2026-11-06T12:46",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mw59n5f8evol5yrhfzk",
-      "cantidadAdquirida": 1
     },
     {
       "id": "mw59xwnqcp73zol7g2",
@@ -4331,21 +4291,6 @@
       "updatedAt": "2026-12-13T16:55"
     },
     {
-      "id": "modq61x2rpj0a13j8tb",
-      "inventarioId": "modq61x2rpj0a13j8tb",
-      "variantKey": "f0003|falda sofia|falda plisada en tela lomas, con cinturon.|m|blanco",
-      "codigo": "F0003",
-      "nombre": "FALDA SOFIA",
-      "categoria": "Faldas",
-      "detalle": "Falda plisada en tela lomas, con cinturon.",
-      "talla": "M",
-      "color": "BLANCO",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/f0003-blanco.webp",
-      "updatedAt": "2026-11-06T12:39"
-    },
-    {
       "id": "modq61x2as0tc849f7",
       "inventarioId": "modq61x2as0tc849f7",
       "variantKey": "f0003|falda sofia|falda plisada en tela lomas, con cinturon.|s|blanco",
@@ -4475,10 +4420,10 @@
       "detalle": "Falda plisada en tela lomas, con cinturon.",
       "talla": "M",
       "color": "NEGRO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0003-negro.webp",
-      "updatedAt": "2026-12-24T16:52"
+      "updatedAt": "2026-12-26T12:04"
     },
     {
       "id": "modq61x2j7hjki54wv",
@@ -5285,10 +5230,10 @@
       "detalle": "DIFERENTES PRENDAS",
       "talla": "",
       "color": "VARIADO",
-      "stock": 31,
+      "stock": 30,
       "pvp": 2,
       "imagen": "fotos_catalogo/vario-variado.webp",
-      "updatedAt": "2026-12-24T16:01"
+      "updatedAt": "2026-12-27T12:53"
     },
     {
       "id": "mxxpa8e640d8p49l2ih",
@@ -5400,30 +5345,10 @@
       "detalle": "Vestido en tela suplex, cuello bandeja, y abertura en pierna.",
       "talla": "Única",
       "color": "COBALTO",
-      "stock": 4,
+      "stock": 3,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0057-cobalto.webp",
-      "updatedAt": "2026-12-21T18:06"
-    },
-    {
-      "id": "mrtpiup4a1olzkjul7",
-      "inventarioId": "mrtpiup4a1olzkjul7",
-      "variantKey": "v0057|vestido abril|vestido en tela suplex, cuello bandeja, y abertura en pierna.|única|negro",
-      "codigo": "v0057",
-      "nombre": "Vestido Abril",
-      "categoria": "Vestidos",
-      "detalle": "Vestido en tela suplex, cuello bandeja, y abertura en pierna.",
-      "talla": "Única",
-      "color": "negro",
-      "stock": 1,
-      "pvp": 40,
-      "imagen": "fotos_catalogo/v0057-negro.webp",
-      "updatedAt": "2026-12-23T20:31",
-      "fechaAdquisicion": "2026-07-20T15:58",
-      "fechaCompra": "2026-07-20",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mrtpiuphcxjdjrr3msr",
-      "cantidadAdquirida": 2
+      "updatedAt": "2026-12-27T14:21"
     },
     {
       "id": "mrtpiup8nxiosm8y3pg",
@@ -5475,10 +5400,10 @@
       "detalle": "Vestido en tela suplex, cuello bandeja, y abertura en pierna.",
       "talla": "Única",
       "color": "UVA",
-      "stock": 6,
+      "stock": 4,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0057-uva.webp",
-      "updatedAt": "2026-12-23T20:31"
+      "updatedAt": "2026-12-27T14:21"
     },
     {
       "id": "mrtpiupforlpkw6srw",
@@ -5540,10 +5465,10 @@
       "detalle": "Vestido en tela suplex, cuello bandeja, y abertura en pierna.",
       "talla": "Única",
       "color": "VERDE PINO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0057-verde-pino.webp",
-      "updatedAt": "2026-12-23T20:31"
+      "updatedAt": "2026-12-27T14:21"
     },
     {
       "id": "mpsjmpvzn7fm3ts1f9b",
@@ -5785,10 +5710,10 @@
       "detalle": "Vestido en tela suplex doble forro, corte sirena asimétrico, con dije en cintura y capa en cintura y hombro.",
       "talla": "Única",
       "color": "Azul noche",
-      "stock": 2,
+      "stock": 1,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0051-azul-noche.webp",
-      "updatedAt": "2026-12-21T19:41",
+      "updatedAt": "2026-12-27T14:21",
       "fechaAdquisicion": "2026-06-30",
       "fechaCompra": "2026-06-30",
       "tipoAdquisicion": "nuevo",
@@ -5885,10 +5810,10 @@
       "detalle": "Vestido en tela suplex doble forro, corte sirena asimétrico, con dije en cintura y capa en cintura y hombro.",
       "talla": "Única",
       "color": "UVA",
-      "stock": 4,
+      "stock": 3,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0051-uva.webp",
-      "updatedAt": "2026-12-26T06:35"
+      "updatedAt": "2026-12-27T14:21"
     },
     {
       "id": "mxxps7i6suhjaxu9ber",
@@ -5900,10 +5825,10 @@
       "detalle": "Vestido en tela suplex doble forro, corte sirena asimétrico, con dije en cintura y capa en cintura y hombro.",
       "talla": "Única",
       "color": "VERD PINO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 40,
       "imagen": "fotos_catalogo/v0051-verd-pino.webp",
-      "updatedAt": "2026-12-21T19:41"
+      "updatedAt": "2026-12-27T14:21"
     },
     {
       "id": "mxxps7ht4xhjwg141ql",
@@ -6255,10 +6180,10 @@
       "detalle": "Vestido tablones con borde blanco en A",
       "talla": "EST (S/M)",
       "color": "AMARILLO",
-      "stock": 3,
+      "stock": 2,
       "pvp": 33,
       "imagen": "fotos_catalogo/v0004-amarillo.webp",
-      "updatedAt": "2026-12-20T13:24"
+      "updatedAt": "2026-12-26T13:15"
     },
     {
       "id": "modjbsva9zmjlhnf3sv",
