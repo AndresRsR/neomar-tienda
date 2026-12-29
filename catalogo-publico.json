@@ -1,9 +1,9 @@
 {
   "version": "neomar-catalogo-v2",
   "source": "neomar-gestion-inventario",
-  "updatedAt": "2026-12-29T13:02:16.687Z",
-  "totalVariantes": 430,
-  "totalStock": 742,
+  "updatedAt": "2026-12-29T22:38:34.092Z",
+  "totalVariantes": 425,
+  "totalStock": 725,
   "items": [
     {
       "id": "mo8qxku9tj4qdkmsiko",
@@ -415,10 +415,10 @@
       "detalle": "Blusa asimetrica en suplex polka dot.",
       "talla": "EST (S/M)",
       "color": "AMARILLO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 15,
       "imagen": "fotos_catalogo/b0026-amarillo.webp",
-      "updatedAt": "2026-12-23T16:30",
+      "updatedAt": "2026-12-29T08:51",
       "fechaAdquisicion": "2026-12-20T11:18",
       "fechaCompra": "2026-12-20T11:12",
       "tipoAdquisicion": "nuevo",
@@ -1286,26 +1286,6 @@
       "cantidadAdquirida": 2
     },
     {
-      "id": "mx9l7n1qd5tf0yafgxr",
-      "inventarioId": "mx9l7n1qd5tf0yafgxr",
-      "variantKey": "b0041|blusa princesa|blusa estilo princesa de tiras, con caida en a, tela tipo sastre|l|negro",
-      "codigo": "B0041",
-      "nombre": "Blusa Princesa",
-      "categoria": "Blusas",
-      "detalle": "Blusa estilo princesa de tiras, con caida en A, tela tipo sastre",
-      "talla": "L",
-      "color": "NEGRO",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/b0041-negro.webp",
-      "updatedAt": "2026-12-08T13:44",
-      "fechaAdquisicion": "2026-12-04T18:00",
-      "fechaCompra": "2026-12-04T17:54",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mx9kzuf72sta48c9k7x",
-      "cantidadAdquirida": 3
-    },
-    {
       "id": "mx9l7n24407o7lykpjy",
       "inventarioId": "mx9l7n24407o7lykpjy",
       "variantKey": "b0041|blusa princesa|blusa estilo princesa de tiras, con caida en a, tela tipo sastre|l|rosado",
@@ -1495,10 +1475,10 @@
       "detalle": "Blusa strapless con dije de Sol.",
       "talla": "Única",
       "color": "azul petroleo",
-      "stock": 3,
+      "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0021-azul-petroleo.webp",
-      "updatedAt": "2026-12-22T09:55"
+      "updatedAt": "2026-12-29T14:16"
     },
     {
       "id": "ms9grv8dtf1gfeychx",
@@ -1665,10 +1645,10 @@
       "detalle": "Blusa con lazo delantero y manga caida",
       "talla": "EST (S/M)",
       "color": "CELESTE",
-      "stock": 2,
+      "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/b0038-celeste.webp",
-      "updatedAt": "2026-12-27T16:40",
+      "updatedAt": "2026-12-29T12:07",
       "fechaAdquisicion": "2026-11-21T05:59",
       "fechaCompra": "2026-11-21T05:56",
       "tipoAdquisicion": "nuevo",
@@ -2494,26 +2474,6 @@
       "tipoAdquisicion": "nuevo",
       "compraId": "mv2a3be3sz1p4vipc3s",
       "cantidadAdquirida": 2
-    },
-    {
-      "id": "mpk0cmhz6hhb3zy21e7",
-      "inventarioId": "mpk0cmhz6hhb3zy21e7",
-      "variantKey": "b0008|corset cynderela|blusa corset, con manga corta.|est (s/m)|celeste",
-      "codigo": "b0008",
-      "nombre": "Corset Cynderela",
-      "categoria": "Blusas",
-      "detalle": "Blusa Corset, con manga corta.",
-      "talla": "EST (S/M)",
-      "color": "Celeste",
-      "stock": 1,
-      "pvp": 22,
-      "imagen": "fotos_catalogo/b0008-celeste.webp",
-      "updatedAt": "2026-05-24T11:44",
-      "fechaAdquisicion": "2026-05-24",
-      "fechaCompra": "2026-05-24",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mpk0cmi3ibaedjoxhmr",
-      "cantidadAdquirida": 1
     },
     {
       "id": "mpk0cmhyizd3d7xrci",
@@ -3445,10 +3405,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "S",
       "color": "BEIGE",
-      "stock": 4,
+      "stock": 3,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-beige.webp",
-      "updatedAt": "2026-12-18T19:10"
+      "updatedAt": "2026-12-29T14:22"
     },
     {
       "id": "modoksyzglfwjftzofh",
@@ -3475,10 +3435,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "M",
       "color": "CAFE",
-      "stock": 3,
+      "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-cafe.webp",
-      "updatedAt": "2026-12-20T13:25"
+      "updatedAt": "2026-12-29T13:38"
     },
     {
       "id": "mpa9bqe7idrw4y0kpa",
@@ -3490,10 +3450,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "S",
       "color": "CAFE",
-      "stock": 6,
+      "stock": 5,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-cafe.webp",
-      "updatedAt": "2026-12-18T19:10"
+      "updatedAt": "2026-12-29T13:38"
     },
     {
       "id": "msp69utbimw4lyin6b",
@@ -3535,10 +3495,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "M",
       "color": "MIEL",
-      "stock": 4,
+      "stock": 3,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-miel.webp",
-      "updatedAt": "2026-12-18T19:10"
+      "updatedAt": "2026-12-29T13:38"
     },
     {
       "id": "modoksyz6qncv10kjyg",
@@ -3670,10 +3630,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "M",
       "color": "VINO",
-      "stock": 2,
+      "stock": 1,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-vino.webp",
-      "updatedAt": "2026-12-23T10:43"
+      "updatedAt": "2026-12-29T13:38"
     },
     {
       "id": "modoksyzi892nxly97",
@@ -3685,10 +3645,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "S",
       "color": "VINO",
-      "stock": 4,
+      "stock": 3,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-vino.webp",
-      "updatedAt": "2026-12-27T16:56"
+      "updatedAt": "2026-12-29T13:38"
     },
     {
       "id": "msp69ut9fvmjpbeh2ft",
@@ -3700,10 +3660,10 @@
       "detalle": "Falda short recta en cuerina.",
       "talla": "XL",
       "color": "VINO",
-      "stock": 3,
+      "stock": 2,
       "pvp": 22,
       "imagen": "fotos_catalogo/f0001-vino.webp",
-      "updatedAt": "2026-12-18T19:10"
+      "updatedAt": "2026-12-29T09:47"
     },
     {
       "id": "mw59xwnqcp73zol7g2",
@@ -5150,10 +5110,10 @@
       "detalle": "DIFERENTES PRENDAS",
       "talla": "",
       "color": "VARIADO",
-      "stock": 29,
+      "stock": 27,
       "pvp": 2,
       "imagen": "fotos_catalogo/vario-variado.webp",
-      "updatedAt": "2026-12-28T17:19"
+      "updatedAt": "2026-12-29T14:16"
     },
     {
       "id": "mxxpa8e640d8p49l2ih",
@@ -5751,41 +5711,6 @@
       "updatedAt": "2026-12-27T14:21"
     },
     {
-      "id": "mxxps7ht4xhjwg141ql",
-      "inventarioId": "mxxps7ht4xhjwg141ql",
-      "variantKey": "v0051|vestido berlin|vestido en tela suplex doble forro, corte sirena asimétrico, con dije en cintura y capa en cintura y hombro.|única|verde olivo",
-      "codigo": "v0051",
-      "nombre": "Vestido Berlin",
-      "categoria": "Vestidos",
-      "detalle": "Vestido en tela suplex doble forro, corte sirena asimétrico, con dije en cintura y capa en cintura y hombro.",
-      "talla": "Única",
-      "color": "VERDE OLIVO",
-      "stock": 1,
-      "pvp": 40,
-      "imagen": "fotos_catalogo/v0051-verde-olivo.webp",
-      "updatedAt": "2026-12-26T06:35"
-    },
-    {
-      "id": "mwqbcer27txduxr266f",
-      "inventarioId": "mwqbcer27txduxr266f",
-      "variantKey": "v0097|vestido burbuja|vestido jumper, strapless corte en a con brillos, tela de encaje.|est (s/m)|beige",
-      "codigo": "V0097",
-      "nombre": "Vestido Burbuja",
-      "categoria": "Vestidos cortos",
-      "detalle": "Vestido jumper, strapless corte en A con brillos, tela de encaje.",
-      "talla": "EST (S/M)",
-      "color": "BEIGE",
-      "stock": 1,
-      "pvp": 28,
-      "imagen": "fotos_catalogo/v0097-beige.webp",
-      "updatedAt": "2026-12-15T09:15",
-      "fechaAdquisicion": "2026-11-21T06:17",
-      "fechaCompra": "2026-11-21T06:13",
-      "tipoAdquisicion": "nuevo",
-      "compraId": "mwqb8ayyz1ed09qgo1g",
-      "cantidadAdquirida": 2
-    },
-    {
       "id": "mx9epp896dyn7rx7n1c",
       "inventarioId": "mx9epp896dyn7rx7n1c",
       "variantKey": "v0099|vestido emilia|vestido en tela suplex, con hombro caido y dije infinito.|est (s/m)|rosado",
@@ -6164,21 +6089,6 @@
       "pvp": 33,
       "imagen": "fotos_catalogo/v0004-lila.webp",
       "updatedAt": "2026-12-20T07:28"
-    },
-    {
-      "id": "modjbsvao6czg1fw4p",
-      "inventarioId": "modjbsvao6czg1fw4p",
-      "variantKey": "v0004|vestido jossie|vestido tablones con borde blanco en a|est (s/m)|negro",
-      "codigo": "V0004",
-      "nombre": "VESTIDO JOSSIE",
-      "categoria": "Vestidos cortos",
-      "detalle": "Vestido tablones con borde blanco en A",
-      "talla": "EST (S/M)",
-      "color": "NEGRO",
-      "stock": 1,
-      "pvp": 33,
-      "imagen": "fotos_catalogo/v0004-negro.webp",
-      "updatedAt": "2026-12-20T13:24"
     },
     {
       "id": "modjbsvalap4szeu6cr",
